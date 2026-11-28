@@ -52,7 +52,7 @@ export default function Hero() {
         />
       </div>
 
-      <h1 className="max-w-xl text-5xl font-extrabold leading-[1.05] tracking-tight text-white md:text-6xl">
+      <h1 className="max-w-xl text-[clamp(2.5rem,4vw+1rem,4.5rem)] font-extrabold leading-none text-white">
         Roofs, Decks &amp; Exteriors Built Right
       </h1>
 

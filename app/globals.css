@@ -39,6 +39,17 @@
   --color-slate-900: #241f19;
 }
 
+/* Display face on headings only (Archivo, slightly expanded and heavy) */
+@layer base {
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-amp), var(--font-display), ui-sans-serif, system-ui, sans-serif;
+    font-stretch: 112%;
+    letter-spacing: -0.02em;
+  }
+}
+
 /* Mobile viewport fixes. `clip` (not `hidden`) keeps the sticky header working. */
 html {
   overflow-x: clip;

@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import "./globals.css";
-import { Inter } from "next/font/google";
+import { Archivo, Inter } from "next/font/google";
+import localFont from "next/font/local";
 import MobileMenu from "@/components/MobileMenu";
 import ScrollHeader from "@/components/ScrollHeader";
 import DesktopNav from "@/components/DesktopNav";
@@ -10,6 +11,25 @@ import JsonLd, { businessJsonLd, websiteJsonLd } from "@/components/JsonLd";
 import { Analytics } from "@vercel/analytics/next";
 
 const inter = Inter({ subsets: ["latin"] });
+
+// Display face for h1-h3 only; body stays Inter
+const archivo = Archivo({
+  subsets: ["latin"],
+  axes: ["wdth"],
+  variable: "--font-display",
+  display: "swap",
+});
+
+// Archivo's ampersand reads like a letter at heavy weights, so headings take
+// just the "&" from Inter (a 1 KB file holding only that glyph).
+const ampersand = localFont({
+  src: "./fonts/inter-ampersand.woff2",
+  weight: "100 900",
+  variable: "--font-amp",
+  display: "swap",
+  adjustFontFallback: false,
+  declarations: [{ prop: "unicode-range", value: "U+0026" }],
+});
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://jpproservicesllc.com"),
@@ -56,7 +76,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   const phoneHref = "+16159564920";
 
   return (
-    <html lang="en" suppressHydrationWarning>
+    <html lang="en" className={`${archivo.variable} ${ampersand.variable}`} suppressHydrationWarning>
       <body className={inter.className} suppressHydrationWarning>
         <a
           href="#main-content"

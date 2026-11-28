@@ -101,11 +101,11 @@ export default function HomePage() {
       </section>
 
       {/* Services */}
-      <section id="services" className="bg-black py-16">
+      <section id="services" className="bg-black py-16 md:py-24">
         <div className="mx-auto w-[min(1200px,94%)]">
-          <div className="text-center mb-12">
-            <h2 className="text-3xl font-bold text-white mb-4">Our Services</h2>
-            <p className="text-lg text-slate-300 max-w-2xl mx-auto">
+          <div className="mb-12 max-w-3xl">
+            <h2 className="text-[clamp(2rem,2.5vw+1rem,3rem)] font-bold leading-[1.05] text-white mb-4">Our Services</h2>
+            <p className="text-lg text-slate-300 max-w-2xl">
               Four services, one crew you can trust from the roof to the backyard.
             </p>
           </div>
@@ -117,7 +117,7 @@ export default function HomePage() {
                 href={`/${service.slug}`}
                 className="group flex flex-col overflow-hidden rounded-xl border border-white/15 bg-white/10 shadow-2xl transition-all duration-300 hover:bg-white/15"
               >
-                <div className="relative aspect-[16/9] bg-gradient-to-br from-blue-700 to-blue-600">
+                <div className="relative aspect-[4/3] bg-gradient-to-br from-blue-700 to-blue-600">
                   {service.image ? (
                     <Image
                       src={service.image.src}
@@ -133,7 +133,7 @@ export default function HomePage() {
                   )}
                 </div>
                 <div className="flex flex-1 flex-col p-6">
-                  <h3 className="text-2xl font-semibold text-white">{service.name}</h3>
+                  <h3 className="text-[1.75rem] font-bold leading-tight text-white">{service.name}</h3>
                   <p className="mt-2 text-slate-300">{service.summary}</p>
                   <ul className="mt-4 space-y-2 text-slate-300">
                     {service.bullets.map((bullet) => (
@@ -227,17 +227,17 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* Why Choose Us */}
-      <section className="bg-black py-16">
+      {/* Why Choose Us: the one light "sand" section for rhythm */}
+      <section className="bg-[#faf7f2] py-16 md:py-24">
         <div className="mx-auto w-[min(1200px,94%)]">
-          <div className="text-center mb-12">
-            <h2 className="text-3xl font-bold text-white mb-4">Why Choose JP Pro Services?</h2>
+          <div className="mb-12 max-w-3xl">
+            <h2 className="text-[clamp(2rem,2.5vw+1rem,3rem)] font-bold leading-[1.05] text-[#535f3d] mb-4">Why Choose JP Pro Services?</h2>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
             {reasons.map((reason) => (
-              <div key={reason.title} className="bg-white/10 backdrop-blur rounded-xl p-8 shadow-2xl hover:bg-white/15 transition-all duration-300 border border-white/15">
-                <h3 className="text-xl font-semibold text-white mb-3">{reason.title}</h3>
-                <p className="text-slate-300 leading-relaxed">{reason.text}</p>
+              <div key={reason.title} className="rounded-xl border border-[#e9e2d6] bg-[#ffffff] p-8 shadow-[0_1px_2px_rgba(30,26,21,0.06)] transition-shadow duration-300 hover:shadow-[0_8px_24px_rgba(30,26,21,0.08)]">
+                <h3 className="text-xl font-bold text-[#1e1a15] mb-3">{reason.title}</h3>
+                <p className="text-[#574e43] leading-relaxed">{reason.text}</p>
               </div>
             ))}
           </div>
@@ -245,11 +245,11 @@ export default function HomePage() {
       </section>
 
       {/* Reviews: real Google reviews, quoted as whole consecutive sentences */}
-      <section className="bg-black py-16">
+      <section className="bg-black py-16 md:py-24">
         <div className="mx-auto w-[min(1200px,94%)]">
-          <div className="text-center mb-12">
-            <h2 className="text-3xl font-bold text-white mb-4">What Our Customers Say</h2>
-            <p className="text-lg text-slate-300 max-w-2xl mx-auto">From our reviews on Google.</p>
+          <div className="mb-12 max-w-3xl">
+            <h2 className="text-[clamp(2rem,2.5vw+1rem,3rem)] font-bold leading-[1.05] text-white mb-4">What Our Customers Say</h2>
+            <p className="text-lg text-slate-300 max-w-2xl">From our reviews on Google.</p>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             {[reviews.roof, reviews.deck, reviews.siding].map((review) => (
@@ -269,7 +269,7 @@ export default function HomePage() {
               </figure>
             ))}
           </div>
-          <div className="mt-10 text-center">
+          <div className="mt-10">
             <a
               href={GOOGLE_REVIEWS_URL}
               target="_blank"
@@ -296,21 +296,21 @@ export default function HomePage() {
       </section>
 
       {/* FAQ Section */}
-      <section id="faq" className="bg-black py-16">
+      <section id="faq" className="bg-black py-16 md:py-24">
         <div className="mx-auto w-[min(1200px,94%)]">
-          <div className="text-center mb-8">
-            <h2 className="text-3xl font-bold text-white mb-4">Frequently Asked Questions</h2>
+          <div className="mb-8 max-w-3xl">
+            <h2 className="text-[clamp(2rem,2.5vw+1rem,3rem)] font-bold leading-[1.05] text-white mb-4">Frequently Asked Questions</h2>
           </div>
           <FAQ />
         </div>
       </section>
 
       {/* Contact Section */}
-      <section id="contact" className="bg-black py-16">
+      <section id="contact" className="bg-black py-16 md:py-24">
         <div className="mx-auto w-[min(1200px,94%)]">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
             <div>
-              <h2 className="mb-2 text-3xl font-bold text-white">Prefer to talk?</h2>
+              <h2 className="mb-2 text-[clamp(2rem,2.5vw+1rem,3rem)] font-bold leading-[1.05] text-white">Prefer to talk?</h2>
               <p className="mb-6 text-slate-300 text-lg">
                 Call us Monday–Saturday, 8:00 AM–4:00 PM, or email us any time.
               </p>
