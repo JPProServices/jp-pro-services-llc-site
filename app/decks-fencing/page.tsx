@@ -17,14 +17,14 @@ export default function Page() {
       heroImage={{ src: "/images/decks/stained-deck-hero.jpg", alt: "Two-story stained wood deck with stairs on a brick home" }}
       offerings={[
         { title: "Decks", text: "New decks and deck replacements in wood or Trex and TimberTech composite, with stairs and railings." },
-        { title: "Fencing", text: "Fence installation. [Confirm fence materials with the owners.]" },
-        { title: "Screened porches", text: "Elevated screened porches with stairs, built onto your home. [Confirm other outdoor living work.]" },
-        { title: "Free estimate", text: "Every project starts with a free, written estimate." },
+        { title: "Fencing", text: "New fences and fence replacements for your yard." },
+        { title: "Screened porches", text: "Elevated screened porches with stairs, built onto your home." },
+        { title: "Free estimate", text: "Every project starts with a free estimate." },
       ]}
-      products={["Trex decking", "TimberTech decking", "Pressure-treated wood [confirm]", "[More deck and fence brands: coming from the owners]"]}
+      products={["Trex decking", "TimberTech decking", "Pressure-treated wood"]}
       warranty={[
         { label: "Labor", value: "2 years" },
-        { label: "Materials", value: "[Manufacturer warranty: confirm]" },
+        { label: "Materials", value: "Per manufacturer" },
       ]}
       gallery={[
         { src: "/images/decks/stained-deck-aerial.jpg", alt: "Aerial view of a two-story stained deck on a brick home" },

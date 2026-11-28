@@ -23,12 +23,12 @@ export default function Page() {
       intro="New GAF asphalt shingle roofs for homeowners within 50 miles of Nashville, installed by a GAF certified contractor."
       heroImage={drone("front-angle", "Two-story home with a new GAF shingle roof")}
       offerings={[
-        { title: "GAF shingles", text: "[Confirm which GAF shingle lines you install.]" },
+        { title: "GAF shingles", text: "Asphalt shingle roofs from GAF, in a range of colors." },
         { title: "GAF certified", text: "Installed by a GAF certified residential roofing contractor." },
         { title: "Replacement", text: "Full tear-off and a new GAF shingle roof." },
         { title: "Repairs", text: "Shingle and flashing repairs with GAF materials." },
       ]}
-      products={["GAF asphalt shingles", "[Confirm GAF shingle lines and colors]"]}
+      products={["GAF asphalt shingles"]}
       warranty={[
         { label: "Labor", value: "5 years" },
         { label: "Materials", value: "50 years" },

@@ -23,6 +23,8 @@ type Props = {
   galleryNote?: string;
   related?: { title: string; links: LinkItem[] }[];
   review?: Review;
+  // Overrides the "Warranty" step text when the warranty rows don't read as one sentence.
+  warrantyStep?: string;
   aside?: ReactNode;
 };
 
@@ -41,11 +43,12 @@ export default function ServicePage({
   galleryNote,
   related,
   review,
+  warrantyStep,
   aside,
 }: Props) {
-  // "5 years labor and 50 years materials": only rows the client has confirmed (no [brackets]).
+  // "5 years labor and 50 years materials": only rows that state a term ("2 years", not "Per manufacturer").
   const warrantyText = warranty
-    .filter((row) => !row.value.includes("["))
+    .filter((row) => /^\d/.test(row.value))
     .map((row) => `${row.value} ${row.label.toLowerCase()}`)
     .join(" and ");
 
@@ -98,7 +101,7 @@ export default function ServicePage({
               { title: "Reach out", text: "Call us Mon–Sat, 8:00 AM–4:00 PM, or send the form." },
               { title: "Free estimate", text: "We look at your project and give you an estimate before any work begins." },
               { title: "The work", text: "Our crew does the job, led by an owner with 19 years of construction experience." },
-              { title: "Warranty", text: warrantyText ? `Your project is backed by ${warrantyText}.` : "Your project is backed by our labor warranty." },
+              { title: "Warranty", text: warrantyStep ?? (warrantyText ? `Your project is backed by ${warrantyText}.` : "Your project is backed by our labor warranty.") },
             ].map((step, index) => (
               <li key={step.title} className="rounded-xl border border-white/15 bg-black/40 p-6">
                 <span className="flex h-10 w-10 items-center justify-center rounded-full bg-yellow-500 font-bold text-black" aria-hidden="true">

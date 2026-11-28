@@ -24,7 +24,7 @@ export default function Page() {
         { title: "Gutters", text: "Gutter and downspout installation, including copper gutters." },
         { title: "Roof types", text: "Asphalt shingles, metal, tile and slate, and flat roofs." },
       ]}
-      products={["GAF roofing systems, installed by a GAF certified contractor", "[More roofing and gutter brands: coming from the owners]"]}
+      products={["GAF roofing systems, installed by a GAF certified contractor", "Copper and standard gutters and downspouts"]}
       warranty={[
         { label: "Labor", value: "5 years" },
         { label: "Materials", value: "50 years" },

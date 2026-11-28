@@ -16,13 +16,13 @@ export default function Page() {
       intro="Siding and exterior finishes for homeowners within 50 miles of Nashville."
       heroImage={{ src: "/images/siding/board-batten-gable-hero.jpg", alt: "Board-and-batten siding on a gable above brick" }}
       offerings={[
-        { title: "Siding", text: "Siding installation and replacement, including board-and-batten. [Confirm siding materials with the owners.]" },
-        { title: "Exterior finishes", text: "[Confirm exterior finish work with the owners: trim, soffit, fascia, paint.]" },
+        { title: "Siding", text: "Siding installation and replacement, including board-and-batten." },
+        { title: "Exterior finishes", text: "Exterior finish work that completes your siding project." },
       ]}
-      products={["[Siding and exterior brands: coming from the owners]"]}
+      products={["Board-and-batten siding", "Materials chosen with you during your free estimate"]}
       warranty={[
         { label: "Labor", value: "2 years" },
-        { label: "Materials", value: "[Manufacturer warranty: confirm]" },
+        { label: "Materials", value: "Per manufacturer" },
       ]}
       gallery={[
         { src: "/images/siding/board-batten-rear.jpg", alt: "Board-and-batten gable siding above brick" },

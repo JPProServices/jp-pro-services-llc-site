@@ -16,13 +16,13 @@ export default function Page() {
       intro="Interior remodeling and home improvement projects for homeowners within 50 miles of Nashville."
       heroImage={{ src: "/images/remodel/sunroom-side.jpg", alt: "Sunroom with tall windows being finished on a yellow home" }}
       offerings={[
-        { title: "Interior remodeling", text: "[Confirm room types with the owners: kitchens, bathrooms, basements.]" },
+        { title: "Interior remodeling", text: "Kitchens, bathrooms and flooring, from a single room to a full remodel." },
         { title: "Home improvement", text: "Projects planned and finished by a crew led by an owner with 19 years of construction experience." },
       ]}
-      products={["[Brands: coming from the owners]"]}
+      products={["Cabinetry, tile, lighting and flooring, chosen with you during your free estimate"]}
       warranty={[
         { label: "Labor", value: "2 years" },
-        { label: "Materials", value: "[Manufacturer warranty: confirm]" },
+        { label: "Materials", value: "Per manufacturer" },
       ]}
       gallery={[
         { src: "/images/remodel/ranch-front-evening-hero.jpg", alt: "Wood-sided ranch home with a lit front porch at dusk" },

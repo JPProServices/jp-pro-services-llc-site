@@ -30,9 +30,10 @@ export default function Page() {
       ]}
       products={["GAF roofing materials"]}
       warranty={[
-        { label: "Labor", value: "5 years [confirm for repairs]" },
-        { label: "Materials", value: "50 years [confirm for repairs]" },
+        { label: "New roofs", value: "5 yr labor, 50 yr materials" },
+        { label: "Repairs", value: "Explained in your estimate" },
       ]}
+      warrantyStep="Your repair warranty is explained in your estimate."
       gallery={[
         drone("rear-corner", "Rear corner of a home with a new shingle roof"),
         drone("street", "Home with a new roof seen from the street"),
