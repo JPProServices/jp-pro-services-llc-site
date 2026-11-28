@@ -16,8 +16,12 @@ export default function Page() {
       intro="Interior remodeling and home improvement projects for homeowners within 50 miles of Nashville."
       heroImage={{ src: "/images/remodel/sunroom-side.jpg", alt: "Sunroom with tall windows being finished on a yellow home" }}
       offerings={[
-        { title: "Interior remodeling", text: "Kitchens, bathrooms and flooring, from a single room to a full remodel." },
+        { title: "Kitchens", text: "Cabinets, countertops, backsplash, lighting and fixtures." },
+        { title: "Bathrooms", text: "Showers, tubs, tile, vanities and fixtures." },
+        { title: "Flooring", text: "Hardwood, luxury vinyl plank and tile flooring." },
+        { title: "Interior finishes", text: "Drywall, interior painting and trim carpentry." },
         { title: "Home improvement", text: "Projects planned and finished by a crew led by an owner with 19 years of construction experience." },
+        { title: "Free estimate", text: "We walk the space with you and give you an estimate before any work begins." },
       ]}
       products={["Cabinetry, tile, lighting and flooring, chosen with you during your free estimate"]}
       warranty={[

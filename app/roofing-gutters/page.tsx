@@ -21,10 +21,12 @@ export default function Page() {
       offerings={[
         { title: "Roof replacement", text: "Full tear-off and a new roof with GAF materials, with a written estimate before work begins." },
         { title: "Roof repair", text: "Leaks, missing shingles and flashing. Fast scheduling for storm damage and leak repairs." },
-        { title: "Gutters", text: "Gutter and downspout installation, including copper gutters." },
-        { title: "Roof types", text: "Asphalt shingles, metal, tile and slate, and flat roofs." },
+        { title: "Roof inspections", text: "We check your roof, flashing and vents and tell you what it needs, as part of your free estimate." },
+        { title: "Gutters", text: "Seamless aluminum and copper gutters and downspouts, new or replacement." },
+        { title: "Gutter guards", text: "Guards that keep leaves and debris out of your gutters." },
+        { title: "Roof types", text: "GAF asphalt shingle roofs. Ask us about other roof types during your free estimate." },
       ]}
-      products={["GAF roofing systems, installed by a GAF certified contractor", "Copper and standard gutters and downspouts"]}
+      products={["GAF roofing systems, installed by a GAF certified contractor", "Seamless aluminum and copper gutters, downspouts and gutter guards"]}
       warranty={[
         { label: "Labor", value: "5 years" },
         { label: "Materials", value: "50 years" },

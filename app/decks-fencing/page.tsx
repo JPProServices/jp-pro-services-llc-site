@@ -17,9 +17,11 @@ export default function Page() {
       heroImage={{ src: "/images/decks/stained-deck-hero.jpg", alt: "Two-story stained wood deck with stairs on a brick home" }}
       offerings={[
         { title: "Decks", text: "New decks and deck replacements in wood or Trex and TimberTech composite, with stairs and railings." },
-        { title: "Fencing", text: "New fences and fence replacements for your yard." },
+        { title: "Deck repair and resurfacing", text: "New boards, railings and stairs for a deck that has seen better days." },
+        { title: "Fencing", text: "Wood privacy, vinyl and aluminum fences, new or replacement." },
         { title: "Screened porches", text: "Elevated screened porches with stairs, built onto your home." },
-        { title: "Free estimate", text: "Every project starts with a free estimate." },
+        { title: "Covered patios and pergolas", text: "Shade and shelter for the time you spend outside." },
+        { title: "Railings and stairs", text: "Wood, composite and metal railings and new deck stairs." },
       ]}
       products={["Trex decking", "TimberTech decking", "Pressure-treated wood"]}
       warranty={[

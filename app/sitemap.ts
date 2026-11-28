@@ -14,6 +14,7 @@ const paths = [
   "/asphalt-shingles",
   "/storm-damage",
   "/gallery",
+  "/privacy",
 ];
 
 export default function sitemap(): MetadataRoute.Sitemap {

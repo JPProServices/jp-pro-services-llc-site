@@ -15,7 +15,7 @@ export const services: Service[] = [
     name: "Roofing & Gutters",
     shortName: "Roofing & Gutters",
     summary: "Roof replacement, roof repair and gutters, installed with GAF materials by a GAF certified contractor.",
-    bullets: ["Roof replacement", "Roof repair", "Gutters"],
+    bullets: ["Roof replacement", "Roof repair", "Gutters and gutter guards"],
     image: {
       src: "/images/roofing/roof-2026-11-hero.jpg",
       alt: "Aerial view of a brick home with a new dark gray shingle roof",
@@ -36,7 +36,7 @@ export const services: Service[] = [
     name: "Siding & Exterior Finishes",
     shortName: "Siding & Exteriors",
     summary: "Siding and exterior finishes that protect your home and refresh how it looks from the street.",
-    bullets: ["Siding installation and replacement", "Board-and-batten siding", "Exterior finishes"],
+    bullets: ["Vinyl, fiber cement and board-and-batten siding", "Siding repair and replacement", "Soffit, fascia and trim"],
     image: { src: "/images/siding/board-batten-gable-hero.jpg", alt: "Board-and-batten siding on a gable above brick" },
     warranty: "2-year labor warranty",
   },

@@ -41,6 +41,14 @@ function LicenseLink() {
   );
 }
 
+function PrivacyLink() {
+  return (
+    <a href="/privacy" className="text-xs text-slate-400 underline-offset-2 hover:text-yellow-400 hover:underline">
+      Privacy Policy
+    </a>
+  );
+}
+
 const ADDRESS = "2803 Foster Ave, Suite 101, Nashville, TN 37210";
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
@@ -124,6 +132,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
               <p className="text-sm text-slate-300">{ADDRESS}</p>
               <SocialLinks />
               <LicenseLink />
+              <PrivacyLink />
               <div className="text-xs text-slate-400">
                 © <span suppressHydrationWarning>{new Date().getFullYear()}</span> JP Pro Services. All rights reserved.
               </div>
@@ -152,6 +161,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
 
               <div className="flex flex-col items-end gap-1 text-xs text-slate-400">
                 <LicenseLink />
+                <PrivacyLink />
                 <span>© <span suppressHydrationWarning>{new Date().getFullYear()}</span> JP Pro Services. All rights reserved.</span>
               </div>
             </div>

@@ -137,7 +137,13 @@ export default function LeadCTA({ variant = "card", kind = "estimate" }: Props) 
 
         <label htmlFor={id("consent")} className="flex items-start gap-2 text-xs text-slate-300">
           <input type="checkbox" name="consent" id={id("consent")} required className="mt-[3px]" />
-          <span>I agree to be contacted about my request by phone, text or email. Msg/data rates may apply.</span>
+          <span>
+            I agree to be contacted about my request by phone, text or email. Msg/data rates may apply. See our{" "}
+            <a href="/privacy" className="underline underline-offset-2 hover:text-white">
+              Privacy Policy
+            </a>
+            .
+          </span>
         </label>
 
         <button
