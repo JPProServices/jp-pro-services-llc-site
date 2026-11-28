@@ -30,7 +30,7 @@ export default function LeadCTA({ variant = "card", kind = "estimate" }: Props) 
     const form = e.currentTarget;
     if (!form.reportValidity()) return;
     if (!action) {
-      setStatus({ type: "error", message: `Our form isn't available right now. Please call us at ${PHONE}.` });
+      setStatus({ type: "error", message: "Our form isn't available right now. Please call us instead." });
       return;
     }
     setStatus({ type: "sending" });
@@ -44,7 +44,7 @@ export default function LeadCTA({ variant = "card", kind = "estimate" }: Props) 
       form.reset();
       setStatus({ type: "sent" });
     } catch {
-      setStatus({ type: "error", message: `Something went wrong sending your request. Please call us at ${PHONE}.` });
+      setStatus({ type: "error", message: "Something went wrong sending your request. Please call us instead." });
     }
   }
 
@@ -154,8 +154,9 @@ export default function LeadCTA({ variant = "card", kind = "estimate" }: Props) 
         </button>
 
         {status.type === "error" ? (
-          <div role="alert" className="rounded-lg border border-red-200 bg-red-50 px-4 py-3 text-sm text-red-800">
-            {status.message}
+          <div role="alert" tabIndex={-1} ref={(el) => el?.focus()} className="rounded-lg border border-red-200 bg-red-50 px-4 py-3 text-sm text-red-800">
+            {status.message}{" "}
+            <a href="tel:+16159564920" className="font-semibold underline underline-offset-2">Call {PHONE}</a>
           </div>
         ) : null}
       </form>

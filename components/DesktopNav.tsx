@@ -41,7 +41,11 @@ function RoofingMenu({
         className="nav-link-gold flex items-center gap-1 whitespace-nowrap py-2"
         aria-expanded={isOpen}
         aria-controls="roofing-menu"
-        onClick={onToggle}
+        onClick={(event) => {
+          // detail > 0 means a mouse click (hover already opened it); 0 means keyboard
+          if (event.detail > 0) onOpen();
+          else onToggle();
+        }}
       >
         Roofing &amp; Gutters
         <svg

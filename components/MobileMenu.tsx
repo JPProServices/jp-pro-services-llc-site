@@ -1,5 +1,6 @@
 "use client";
 import { useState, useEffect, useRef } from "react";
+import { createPortal } from "react-dom";
 
 import { roofingMenu, services } from "@/components/services";
 
@@ -101,7 +102,8 @@ export default function MobileMenu({ phone, phoneHref }: Props) {
       </button>
       
       {/* Mobile Menu Overlay */}
-      {isOpen && (
+      {/* Portal to <body>: the sticky header's backdrop-filter would otherwise position the fixed menu off-screen after scrolling */}
+      {isOpen && createPortal(
         <div 
           className="fixed inset-0 bg-black bg-opacity-75" 
           style={{
@@ -209,7 +211,8 @@ export default function MobileMenu({ phone, phoneHref }: Props) {
               </div>
             </nav>
           </div>
-        </div>
+        </div>,
+        document.body,
       )}
     </div>
   );

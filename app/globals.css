@@ -70,6 +70,10 @@ body {
   outline-offset: 2px;
 }
 
+#main-content:focus {
+  outline: none;
+}
+
 /* Hero background fades as the page scrolls (Three Stone / Seek One style) */
 @keyframes hero-fade-out {
   to { opacity: 0.2; }

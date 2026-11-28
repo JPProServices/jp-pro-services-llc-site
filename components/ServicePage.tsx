@@ -231,7 +231,7 @@ export default function ServicePage({
             <a href="tel:+16159564920" className="btn-gold inline-flex items-center gap-2 rounded-lg px-6 py-3">
               Call {PHONE}
             </a>
-            <a href="#estimate" className="inline-flex items-center gap-2 rounded-lg border border-white/60 px-6 py-3 font-semibold text-white transition-colors hover:bg-white/10">
+            <a href="#estimate" className="inline-flex items-center gap-2 rounded-lg border border-white/60 px-6 py-3 font-semibold text-white transition-colors hover:bg-black/30">
               Request a Free Estimate
             </a>
           </div>

@@ -26,6 +26,8 @@ export default function TrustBadges({ size = "sm", showLicensedBadge = true, dot
       <img
         src="/GAF_Certified_Residential.png"
         alt="GAF Certified Residential Roofing Contractor"
+        width={250}
+        height={258}
         className={`${gafHeight} w-auto ${LOGO_SHADOW}`}
       />
       {showLicensedBadge ? (

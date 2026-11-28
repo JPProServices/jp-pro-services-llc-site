@@ -18,6 +18,7 @@ export function pageMetadata(
       url: path,
       siteName: "JP Pro Services",
       type: "website",
+      images: ["/opengraph-image.png"],
     },
     ...(options.noindex ? { robots: { index: false, follow: true } } : {}),
   };
