@@ -62,22 +62,27 @@ function ShieldIcon() {
   );
 }
 
+// Short on purpose: a homeowner should get why in about 10 seconds.
 const reasons = [
   {
-    title: "Licensed, Insured & Bonded",
-    text: "Tennessee Home Improvement License #13503, BBB accredited and a GAF certified roofing contractor. Established in 2024 and led by an owner with 19 years of construction experience.",
+    title: "Licensed & Insured",
+    text: "TN License #13503. Insured and bonded.",
+    icon: "M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z",
   },
   {
     title: "Local to Nashville",
-    text: "We work with homeowners within 50 miles of Nashville, from our office on Foster Avenue.",
+    text: "Serving homes within 50 miles.",
+    icon: "M17.657 16.657L13.414 20.9a2 2 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0zM15 11a3 3 0 11-6 0 3 3 0 016 0z",
   },
   {
     title: "Products We Trust",
-    text: "GAF for roofing, Trex and TimberTech for decks. We walk you through the options during your free estimate.",
+    text: "GAF roofs. Trex and TimberTech decks.",
+    icon: "M5 13l4 4L19 7",
   },
   {
-    title: "Customer-First Service",
-    text: "Free estimates, transparent pricing and responsive support. Our office is open Monday–Saturday, 8:00 AM–4:00 PM.",
+    title: "Free Estimates",
+    text: "You see the price before any work begins.",
+    icon: "M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4",
   },
 ];
 
@@ -103,9 +108,9 @@ export default function HomePage() {
       {/* Services */}
       <section id="services" className="bg-black py-16 md:py-24">
         <div className="mx-auto w-[min(1200px,94%)]">
-          <div className="mb-12 max-w-3xl">
+          <div className="mx-auto mb-12 max-w-3xl text-center">
             <h2 className="text-[clamp(2rem,2.5vw+1rem,3rem)] font-bold leading-[1.05] text-white mb-4">Our Services</h2>
-            <p className="text-lg text-slate-300 max-w-2xl">
+            <p className="mx-auto max-w-2xl text-lg text-slate-300">
               Four services, one crew you can trust from the roof to the backyard.
             </p>
           </div>
@@ -227,17 +232,24 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* Why Choose Us: the one light "sand" section for rhythm */}
-      <section className="bg-[#faf7f2] py-16 md:py-24">
+      {/* Why Choose Us: a muted moss band for rhythm between the dark sections */}
+      <section className="bg-[#2f3526] py-16 md:py-24">
         <div className="mx-auto w-[min(1200px,94%)]">
-          <div className="mb-12 max-w-3xl">
-            <h2 className="text-[clamp(2rem,2.5vw+1rem,3rem)] font-bold leading-[1.05] text-[#535f3d] mb-4">Why Choose JP Pro Services?</h2>
+          <div className="mx-auto mb-12 max-w-3xl text-center">
+            <h2 className="text-[clamp(2rem,2.5vw+1rem,3rem)] font-bold leading-[1.05] text-white">Why Choose JP Pro Services?</h2>
           </div>
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+          <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4 lg:gap-6">
             {reasons.map((reason) => (
-              <div key={reason.title} className="rounded-xl border border-[#e9e2d6] bg-[#ffffff] p-8 shadow-[0_1px_2px_rgba(30,26,21,0.06)] transition-shadow duration-300 hover:shadow-[0_8px_24px_rgba(30,26,21,0.08)]">
-                <h3 className="text-xl font-bold text-[#1e1a15] mb-3">{reason.title}</h3>
-                <p className="text-[#574e43] leading-relaxed">{reason.text}</p>
+              <div key={reason.title} className="flex items-start gap-4 rounded-xl border border-white/10 bg-white/5 p-6 lg:flex-col">
+                <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-lg bg-yellow-400 text-black">
+                  <svg className="h-6 w-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d={reason.icon} />
+                  </svg>
+                </span>
+                <div>
+                  <h3 className="text-xl font-bold text-white">{reason.title}</h3>
+                  <p className="mt-1 text-slate-300">{reason.text}</p>
+                </div>
               </div>
             ))}
           </div>
@@ -247,9 +259,9 @@ export default function HomePage() {
       {/* Reviews: real Google reviews, quoted as whole consecutive sentences */}
       <section className="bg-black py-16 md:py-24">
         <div className="mx-auto w-[min(1200px,94%)]">
-          <div className="mb-12 max-w-3xl">
+          <div className="mx-auto mb-12 max-w-3xl text-center">
             <h2 className="text-[clamp(2rem,2.5vw+1rem,3rem)] font-bold leading-[1.05] text-white mb-4">What Our Customers Say</h2>
-            <p className="text-lg text-slate-300 max-w-2xl">From our reviews on Google.</p>
+            <p className="mx-auto max-w-2xl text-lg text-slate-300">From our reviews on Google.</p>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             {[reviews.roof, reviews.deck, reviews.siding].map((review) => (
@@ -269,7 +281,7 @@ export default function HomePage() {
               </figure>
             ))}
           </div>
-          <div className="mt-10">
+          <div className="mt-10 text-center">
             <a
               href={GOOGLE_REVIEWS_URL}
               target="_blank"
@@ -298,7 +310,7 @@ export default function HomePage() {
       {/* FAQ Section */}
       <section id="faq" className="bg-black py-16 md:py-24">
         <div className="mx-auto w-[min(1200px,94%)]">
-          <div className="mb-8 max-w-3xl">
+          <div className="mx-auto mb-8 max-w-3xl text-center">
             <h2 className="text-[clamp(2rem,2.5vw+1rem,3rem)] font-bold leading-[1.05] text-white mb-4">Frequently Asked Questions</h2>
           </div>
           <FAQ />
