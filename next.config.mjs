@@ -8,12 +8,8 @@ const nextConfig = {
     return [
       // The Roofing & Gutters page replaces the old residential roofing page.
       { source: "/residential-roofing", destination: "/roofing-gutters", permanent: true },
-      // Unconfirmed roofing types: temporary redirects until the client confirms they offer them.
-      ...["/commercial-roofing", "/flat-roofing", "/tile-slate", "/metal-roofing"].map((source) => ({
-        source,
-        destination: "/roofing-gutters",
-        permanent: false,
-      })),
+      // They don't do tile or slate roofs.
+      { source: "/tile-slate", destination: "/roofing-gutters", permanent: true },
       // Business-card QR code: give scans their own page so they can be counted.
       {
         source: "/",

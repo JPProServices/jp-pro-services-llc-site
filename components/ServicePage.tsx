@@ -143,12 +143,12 @@ export default function ServicePage({
         </div>
       </section>
 
-      {/* Gallery */}
-      <section className="bg-black py-16">
-        <div className="mx-auto w-[min(1200px,94%)]">
-          <h2 className="text-3xl font-bold text-white">Recent work</h2>
-          {galleryNote ? <p className="mt-2 text-slate-400">{galleryNote}</p> : null}
-          {gallery.length ? (
+      {/* Gallery: left out until there are photos of this kind of work */}
+      {gallery.length ? (
+        <section className="bg-black py-16">
+          <div className="mx-auto w-[min(1200px,94%)]">
+            <h2 className="text-3xl font-bold text-white">Recent work</h2>
+            {galleryNote ? <p className="mt-2 text-slate-400">{galleryNote}</p> : null}
             <div className="mt-8 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
               {gallery.map((photo) => (
                 <figure key={photo.src}>
@@ -164,20 +164,9 @@ export default function ServicePage({
                 </figure>
               ))}
             </div>
-          ) : (
-            <div className="mt-8 grid grid-cols-1 gap-4 sm:grid-cols-3">
-              {[1, 2, 3].map((n) => (
-                <div
-                  key={n}
-                  className="flex aspect-[3/2] items-center justify-center rounded-xl border-2 border-dashed border-zinc-600 p-6 text-center text-slate-400"
-                >
-                  [Project photo {n}: coming from Jessica]
-                </div>
-              ))}
-            </div>
-          )}
-        </div>
-      </section>
+          </div>
+        </section>
+      ) : null}
 
       {related?.length ? (
         <section className="bg-zinc-900 py-16">

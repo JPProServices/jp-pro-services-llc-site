@@ -55,12 +55,16 @@ export const roofingPages = [
   { href: "/roof-replacement", label: "Roof Replacement" },
   { href: "/roof-repair", label: "Roof Repair" },
   { href: "/asphalt-shingles", label: "GAF Asphalt Shingles" },
+  { href: "/metal-roofing", label: "Metal Roofing" },
+  { href: "/flat-roofing", label: "Flat Roofing" },
 ];
 
-export const secondaryRoofingPages = [{ href: "/storm-damage", label: "Storm Damage & Insurance Claims" }];
+export const secondaryRoofingPages = [
+  { href: "/commercial-roofing", label: "Commercial Roofing" },
+  { href: "/storm-damage", label: "Storm Damage & Insurance Claims" },
+];
 
-// Roofing dropdown. Commercial, flat, tile & slate and metal pages stay hidden
-// (noindex, not linked) until the client confirms they offer that work.
+// Roofing dropdown. They don't do tile or slate (that URL redirects).
 export const roofingMenu = [
   {
     title: "Roofing services",
@@ -68,6 +72,9 @@ export const roofingMenu = [
       { href: "/roof-replacement", label: "Roof Replacement" },
       { href: "/roof-repair", label: "Roof Repair" },
       { href: "/asphalt-shingles", label: "GAF Asphalt Shingles" },
+      { href: "/metal-roofing", label: "Metal Roofing" },
+      { href: "/flat-roofing", label: "Flat Roofing (TPO, EPDM)" },
+      { href: "/commercial-roofing", label: "Commercial Roofing" },
       { href: "/storm-damage", label: "Storm Damage & Insurance" },
     ],
   },

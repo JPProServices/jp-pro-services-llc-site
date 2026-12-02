@@ -24,9 +24,9 @@ export default function Page() {
         { title: "Roof inspections", text: "We check your roof, flashing and vents and tell you what it needs, as part of your free estimate." },
         { title: "Gutters", text: "Seamless aluminum and copper gutters and downspouts, new or replacement." },
         { title: "Gutter guards", text: "Guards that keep leaves and debris out of your gutters." },
-        { title: "Roof types", text: "GAF asphalt shingle roofs. Ask us about other roof types during your free estimate." },
+        { title: "Roof types", text: "GAF asphalt shingles, metal roofs and flat roofs (TPO, EPDM rubber and PVC), for homes and businesses." },
       ]}
-      products={["GAF roofing systems, installed by a GAF certified contractor", "Seamless aluminum and copper gutters, downspouts and gutter guards"]}
+      products={["GAF roofing systems, installed by a GAF certified contractor", "Metal roofing", "TPO, EPDM rubber and PVC flat roofing", "Seamless aluminum and copper gutters, downspouts and gutter guards"]}
       warranty={[
         { label: "Labor", value: "5 years" },
         { label: "Materials", value: "50 years" },

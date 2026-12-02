@@ -4,7 +4,7 @@ import { useState } from "react";
 const faqs = [
   {
     question: "What services do you offer?",
-    answer: "Roofing and gutters; decks, fencing and outdoor living; siding and exterior finishes; and custom remodeling. Every project starts with a free estimate."
+    answer: "Roofing and gutters; decks, fencing and outdoor living; siding and exterior finishes; and custom remodeling. For roofs, that includes shingle, metal and flat roofs, on homes and commercial buildings. Every project starts with a free estimate."
   },
   {
     question: "What areas do you serve?",

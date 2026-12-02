@@ -95,6 +95,8 @@ export default function LeadCTA({ variant = "card", kind = "estimate" }: Props) 
                 <option value="" disabled>Select…</option>
                 <option>Roof Replacement</option>
                 <option>Roof Repair</option>
+                <option>Metal or Flat Roofing</option>
+                <option>Commercial Roofing</option>
                 <option>Gutters</option>
                 <option>Decks, Fencing &amp; Outdoor Living</option>
                 <option>Siding &amp; Exterior Finishes</option>
