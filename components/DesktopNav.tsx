@@ -142,8 +142,8 @@ export default function DesktopNav() {
   }, []);
 
   return (
-    <nav className="hidden xl:flex items-center justify-center flex-1 mx-8" aria-label="Main">
-      <div ref={navRef} className="flex items-center gap-6 text-slate-300 font-medium">
+    <nav className="hidden xl:flex items-center justify-center flex-1 mx-4" aria-label="Main">
+      <div ref={navRef} className="flex items-center gap-5 text-[15px] text-slate-300 font-medium">
         <RoofingMenu
           isOpen={openMenu === "roofing"}
           onToggle={() => setOpenMenu((current) => (current === "roofing" ? null : "roofing"))}

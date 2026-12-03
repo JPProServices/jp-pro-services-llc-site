@@ -93,20 +93,20 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         }}>
           <div className="mx-auto w-[min(1200px,94%)] py-4">
             <div className="flex items-center justify-between gap-4">
-                <a className="flex items-center" href="/" aria-label="JP Pro Services home">
+                <a className="flex shrink-0 items-center" href="/" aria-label="JP Pro Services home">
                   <img
                     src="/jp_golden.png"
                     alt=""
                     width={600}
                     height={96}
-                    className="h-12 w-auto"
+                    className="h-12 w-auto xl:h-10"
                   />
                 </a>
 
                 <DesktopNav />
 
-                {/* Phone: full button on desktop, compact on tablets (the mobile call bar covers phones) */}
-                <div className="hidden xl:block">
+                {/* Phone: full button on wide screens, compact below that (the mobile call bar covers phones) */}
+                <div className="hidden 2xl:block">
                   <a
                     href={`tel:${phoneHref}`}
                     className="group btn-gold inline-flex items-center gap-2 whitespace-nowrap px-5 py-3 rounded-lg shadow-lg"
@@ -117,7 +117,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
                     </svg>
                   </a>
                 </div>
-                <div className="ml-auto hidden md:flex xl:hidden">
+                <div className="ml-auto hidden md:flex 2xl:hidden">
                   <a
                     href={`tel:${phoneHref}`}
                     className="btn-gold inline-flex min-h-[44px] items-center gap-2 whitespace-nowrap rounded-lg px-4 py-2"
@@ -166,7 +166,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
                   alt="JP Pro Services"
                   width={600}
                   height={96}
-                  className="h-10 w-auto self-start"
+                  className="h-auto w-[250px] max-w-full self-start"
                 />
                 <span className="text-xs text-slate-300">{ADDRESS}</span>
               </div>
