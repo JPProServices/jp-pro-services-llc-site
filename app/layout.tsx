@@ -98,7 +98,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
                     src="/jp_golden.png"
                     alt=""
                     width={600}
-                    height={108}
+                    height={96}
                     className="h-12 w-auto"
                   />
                 </a>
@@ -165,7 +165,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
                   src="/jp_golden.png"
                   alt="JP Pro Services"
                   width={600}
-                  height={108}
+                  height={96}
                   className="h-10 w-auto self-start"
                 />
                 <span className="text-xs text-slate-300">{ADDRESS}</span>

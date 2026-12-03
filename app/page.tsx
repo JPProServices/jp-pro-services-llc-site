@@ -233,15 +233,15 @@ export default function HomePage() {
       </section>
 
       {/* Why Choose Us: the logo's gold, as a band between the dark sections */}
-      <section className="bg-gradient-to-br from-[#e0b420] to-[#b89010] py-16 md:py-24">
+      <section className="bg-gradient-to-br from-[#cfaa3c] to-[#a88a2a] py-16 md:py-24">
         <div className="mx-auto w-[min(1200px,94%)]">
           <div className="mx-auto mb-12 max-w-3xl text-center">
             <h2 className="text-[clamp(2rem,2.5vw+1rem,3rem)] font-bold leading-[1.05] text-[#1e1a15]">Why Choose JP Pro Services?</h2>
           </div>
           <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4 lg:gap-6">
             {reasons.map((reason) => (
-              <div key={reason.title} className="flex items-start gap-4 rounded-xl border border-black/10 bg-white/25 p-6 lg:flex-col">
-                <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-lg bg-[#1e1a15] text-[#e8b820]">
+              <div key={reason.title} className="flex items-start gap-4 rounded-xl border border-black/10 bg-white/20 p-6 lg:flex-col">
+                <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-lg bg-[#1e1a15] text-[#e0bc5a]">
                   <svg className="h-6 w-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d={reason.icon} />
                   </svg>
