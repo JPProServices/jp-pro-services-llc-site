@@ -22,6 +22,8 @@ export default function BBBSeal({ className = "", imageClassName = "" }: Props) 
       <img
         src={BBB_IMAGE_SRC}
         alt={BBB_ALT}
+        width={293}
+        height={61}
         className={imageClassName}
         style={{ border: 0 }}
       />

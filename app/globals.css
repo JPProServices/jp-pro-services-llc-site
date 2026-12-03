@@ -48,6 +48,11 @@
     font-stretch: 112%;
     letter-spacing: -0.02em;
   }
+
+  h1,
+  h2 {
+    text-wrap: balance;
+  }
 }
 
 /* Mobile viewport fixes. `clip` (not `hidden`) keeps the sticky header working. */
@@ -77,8 +82,9 @@ body {
 
 /* Focus outline styling */
 :focus-visible {
-  outline: 2px solid #d98a5f;
+  outline: 2px solid #faf7f2;
   outline-offset: 2px;
+  box-shadow: 0 0 0 4px #1e1a15;
 }
 
 #main-content:focus {

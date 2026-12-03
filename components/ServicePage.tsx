@@ -58,20 +58,20 @@ export default function ServicePage({
       {/* Hero */}
       <section className="relative isolate">
         {heroImage ? (
-          <HeroMedia poster={heroImage.src} />
+          <HeroMedia poster={heroImage.src} posterAlt={heroImage.alt} />
         ) : (
           <div aria-hidden className="absolute inset-0 -z-10 bg-gradient-to-br from-zinc-900 via-black to-blue-700/40" />
         )}
-        <div className="relative z-10 mx-auto grid w-[min(1200px,94%)] items-start gap-8 py-12 md:grid-cols-2 md:py-16">
+        <div className="relative z-10 mx-auto grid w-[min(1200px,94%)] items-start gap-8 py-12 lg:grid-cols-2 md:py-16">
           <div>
-            <p className="mb-4 text-sm font-semibold uppercase tracking-[0.2em] text-yellow-400">{name}</p>
+            <p className="mb-4 text-sm font-semibold uppercase tracking-[0.2em] text-yellow-300">{name}</p>
             <h1 className="max-w-xl text-4xl font-extrabold leading-[1.05] tracking-tight text-white md:text-5xl">{headline}</h1>
             <p className="mt-4 max-w-xl text-lg text-slate-200">{intro}</p>
             <div className="mt-6">
               <TrustBadges showLicensedBadge={false} />
             </div>
           </div>
-          <div className="md:pt-2">
+          <div className="lg:pt-2">
             <LeadCTA />
           </div>
         </div>
@@ -149,7 +149,7 @@ export default function ServicePage({
           <div className="mx-auto w-[min(1200px,94%)]">
             <h2 className="text-3xl font-bold text-white">Recent work</h2>
             {galleryNote ? <p className="mt-2 text-slate-400">{galleryNote}</p> : null}
-            <div className="mt-8 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            <div className="mt-8 grid grid-cols-2 gap-3 sm:gap-4 lg:grid-cols-3">
               {gallery.map((photo) => (
                 <figure key={photo.src}>
                   <div className="relative aspect-[3/2] overflow-hidden rounded-xl border border-white/10">

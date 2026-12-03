@@ -20,11 +20,11 @@ const faqs = [
   },
   {
     question: "How long will my project take?",
-    answer: "It depends on the size of the project and the weather. We give you a schedule with your written estimate."
+    answer: "It depends on the size of the project and the weather. We talk through timing with you during your free estimate."
   },
   {
     question: "What does a project typically cost?",
-    answer: "Cost depends on the size of the job, the materials you choose and how complex the work is. We provide transparent, detailed estimates with no surprise costs."
+    answer: "Cost depends on the size of the job, the materials you choose and how complex the work is. Every project starts with a free estimate, so you see the price before any work begins."
   },
   {
     question: "Do you help with insurance claims?",

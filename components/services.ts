@@ -73,7 +73,7 @@ export const roofingMenu = [
       { href: "/roof-repair", label: "Roof Repair" },
       { href: "/asphalt-shingles", label: "GAF Asphalt Shingles" },
       { href: "/metal-roofing", label: "Metal Roofing" },
-      { href: "/flat-roofing", label: "Flat Roofing (TPO, EPDM)" },
+      { href: "/flat-roofing", label: "Flat Roofing" },
       { href: "/commercial-roofing", label: "Commercial Roofing" },
       { href: "/storm-damage", label: "Storm Damage & Insurance" },
     ],

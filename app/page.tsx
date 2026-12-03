@@ -14,8 +14,8 @@ import { GOOGLE_REVIEWS_URL, reviews } from "@/components/reviews";
 
 export const metadata: Metadata = pageMetadata(
   "/",
-  "JP Pro Services | Roofing, Decks, Siding & Remodeling in Nashville",
-  "Roofing and gutters, decks and fencing, siding and remodeling for homeowners within 50 miles of Nashville.",
+  "Nashville Roofing, Decks, Siding & Remodeling | JP Pro Services",
+  "Roofing and gutters, decks and fencing, siding and remodeling within 50 miles of Nashville. GAF certified, BBB accredited, licensed, insured and bonded.",
 );
 
 function TrustMetricCard({
@@ -66,7 +66,7 @@ function ShieldIcon() {
 const reasons = [
   {
     title: "Licensed & Insured",
-    text: "TN License #13503. Insured and bonded.",
+    text: "TN Home Improvement License #13503. Insured and bonded.",
     icon: "M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z",
   },
   {
@@ -97,9 +97,9 @@ export default function HomePage() {
           videoSrc="/videos/home-1280.mp4"
           mobileVideoSrc="/videos/home-854.mp4"
         />
-        <div className="relative z-10 mx-auto w-[min(1200px,94%)] grid items-start gap-8 py-10 md:grid-cols-2 md:py-14">
+        <div className="relative z-10 mx-auto w-[min(1200px,94%)] grid items-start gap-8 pt-10 pb-20 lg:grid-cols-2 md:py-14">
           <Hero />
-          <div className="md:pt-6">
+          <div className="lg:pt-6">
             <LeadCTA />
           </div>
         </div>
@@ -111,7 +111,7 @@ export default function HomePage() {
           <div className="mx-auto mb-12 max-w-3xl text-center">
             <h2 className="text-[clamp(2rem,2.5vw+1rem,3rem)] font-bold leading-[1.05] text-white mb-4">Our Services</h2>
             <p className="mx-auto max-w-2xl text-lg text-slate-300">
-              Four services, one crew you can trust from the roof to the backyard.
+              Four services, from the roof to the backyard.
             </p>
           </div>
 
@@ -181,7 +181,7 @@ export default function HomePage() {
               badge={<MetricIcon accentClassName="bg-blue-700"><ShieldIcon /></MetricIcon>}
               eyebrow="Roofing Warranty"
               title="5 + 50 Years"
-              description="5 years on labor and 50 years on materials for every roof."
+              description="5 years on labor and 50 years on materials on roofing."
             />
             <TrustMetricCard
               badge={
@@ -367,7 +367,7 @@ export default function HomePage() {
                     </svg>
                     <div>
                       <p className="text-white font-medium">Office Hours</p>
-                      <p className="text-slate-300">Mon–Sat: 8:00 AM - 4:00 PM</p>
+                      <p className="text-slate-300">Mon–Sat: 8:00 AM–4:00 PM</p>
                     </div>
                   </div>
                 </div>

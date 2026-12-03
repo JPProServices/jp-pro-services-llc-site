@@ -12,11 +12,14 @@ export const metadata: Metadata = {
 export default function WelcomePage() {
   return (
     <>
-      <div className="border-b border-yellow-500/40 bg-yellow-500/15">
+      <section aria-label="Welcome" className="border-b border-yellow-500/40 bg-yellow-500/15">
         <p className="mx-auto w-[min(1200px,94%)] py-3 text-center font-medium text-white">
-          Thanks for scanning our card! Your free estimate starts right below.
+          Thanks for scanning our card!{" "}
+          <a href="#estimate" className="whitespace-nowrap underline underline-offset-4 hover:text-yellow-300">
+            Get your free estimate
+          </a>
         </p>
-      </div>
+      </section>
       <HomePage />
     </>
   );

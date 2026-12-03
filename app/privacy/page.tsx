@@ -4,7 +4,7 @@ import { pageMetadata } from "@/components/seo";
 export const metadata: Metadata = pageMetadata(
   "/privacy",
   "Privacy Policy | JP Pro Services",
-  "How JP Pro Services uses the information you send through our website.",
+  "How JP Pro Services uses the information you send through our website's quote form, and the services that help run the site.",
 );
 
 const sections = [
@@ -31,8 +31,8 @@ const sections = [
   {
     title: "Services that help run this website",
     body: [
-      "Form messages are delivered to our email by Formspree, a form service. The website is hosted by Vercel, which also gives us simple visitor counts, such as how many people viewed a page. These counts do not identify you and do not use advertising cookies.",
-      "Some pages show badges and links from other sites, such as the Better Business Bureau, Google, Facebook and Instagram. Those sites have their own privacy policies.",
+      "Form messages are sent to our email by Formspree, a form service that also keeps a copy of each message. The website is hosted by Vercel, which also gives us simple visitor counts, such as how many people viewed a page. These counts do not identify you and do not use advertising cookies.",
+      "Some pages show the Better Business Bureau seal and link to other sites, such as Google, Facebook and Instagram. Those sites have their own privacy policies.",
     ],
   },
   {
@@ -45,13 +45,15 @@ const sections = [
 
 export default function PrivacyPage() {
   return (
-    <main className="bg-black py-16 md:py-24">
-      <div className="mx-auto w-[min(760px,94%)]">
+    <main className="bg-black pb-16 md:pb-24">
+      <section className="mx-auto w-[min(760px,94%)] pt-16 md:pt-24">
         <h1 className="text-[clamp(2.25rem,3vw+1rem,3.5rem)] font-extrabold leading-none text-white">Privacy Policy</h1>
         <p className="mt-4 text-sm text-slate-400">Last updated: [date approved]</p>
         <p className="mt-6 text-lg leading-relaxed text-slate-300">
           This page explains what information JP Pro Services receives through this website and how we use it.
         </p>
+      </section>
+      <div className="mx-auto w-[min(760px,94%)]">
 
         {sections.map((section) => (
           <section key={section.title} className="mt-10">

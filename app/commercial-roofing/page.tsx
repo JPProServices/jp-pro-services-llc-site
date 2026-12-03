@@ -7,7 +7,7 @@ import { roofingPages, secondaryRoofingPages } from "@/components/services";
 export const metadata: Metadata = pageMetadata(
   "/commercial-roofing",
   "Commercial Roofing in Nashville | JP Pro Services",
-  "Commercial roof replacement, repair and maintenance near Nashville: TPO, EPDM, PVC, metal and shingle roofs.",
+  "Commercial roof replacement, repair and maintenance within 50 miles of Nashville: TPO, EPDM rubber, PVC, metal and shingle roofs, with free estimates.",
 );
 
 export default function Page() {

@@ -19,7 +19,7 @@ export default function Page() {
       intro="Roof replacement, roof repair and gutters for homeowners within 50 miles of Nashville, installed by a GAF certified contractor."
       heroImage={drone("hero", "Aerial view of a brick home with a new dark gray shingle roof")}
       offerings={[
-        { title: "Roof replacement", text: "Full tear-off and a new roof with GAF materials, with a written estimate before work begins." },
+        { title: "Roof replacement", text: "Full tear-off and a new roof with GAF materials, with an estimate before any work begins." },
         { title: "Roof repair", text: "Leaks, missing shingles and flashing. Fast scheduling for storm damage and leak repairs." },
         { title: "Roof inspections", text: "We check your roof, flashing and vents and tell you what it needs, as part of your free estimate." },
         { title: "Gutters", text: "Seamless aluminum and copper gutters and downspouts, new or replacement." },

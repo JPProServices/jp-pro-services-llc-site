@@ -2,9 +2,10 @@ import type { Metadata } from "next";
 import { pageMetadata } from "@/components/seo";
 
 import ServicePage from "@/components/ServicePage";
+import { services } from "@/components/services";
 import { reviews } from "@/components/reviews";
 
-export const metadata: Metadata = pageMetadata("/remodeling", "Custom Remodeling in Nashville | JP Pro Services", "Interior remodeling and home improvement near Nashville, with a 2-year labor warranty.");
+export const metadata: Metadata = pageMetadata("/remodeling", "Custom Remodeling in Nashville | JP Pro Services", "Kitchen, bathroom and flooring remodeling for homes within 50 miles of Nashville. Free estimates, licensed and insured, with a 2-year labor warranty.");
 
 export default function Page() {
   return (
@@ -33,6 +34,12 @@ export default function Page() {
         { src: "/images/remodel/sunroom-progress.jpg", alt: "Crew finishing a sunroom with tall windows" },
         { src: "/images/remodel/ranch-porch.jpg", alt: "Wraparound wood porch on a ranch home" },
         { src: "/images/remodel/ranch-side.jpg", alt: "Side view of a wood-sided ranch home with a porch" },
+      ]}
+      related={[
+        {
+          title: "Other services",
+          links: services.filter((s) => s.slug !== "remodeling").map((s) => ({ href: `/${s.slug}`, label: s.name })),
+        },
       ]}
     />
   );

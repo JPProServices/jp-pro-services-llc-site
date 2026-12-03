@@ -7,7 +7,7 @@ import { roofingPages, secondaryRoofingPages } from "@/components/services";
 export const metadata: Metadata = pageMetadata(
   "/metal-roofing",
   "Metal Roofing in Nashville | JP Pro Services",
-  "Standing seam and metal panel roofs installed and repaired near Nashville, with a 5-year labor warranty.",
+  "Standing seam and metal panel roofs installed and repaired for homes and businesses within 50 miles of Nashville, with a 5-year labor warranty.",
 );
 
 export default function Page() {
@@ -19,7 +19,7 @@ export default function Page() {
       intro="Metal roof installation and repair for homes and businesses within 50 miles of Nashville."
       heroImage={null}
       offerings={[
-        { title: "Standing seam roofs", text: "Clean, continuous seams with hidden fasteners, for a modern look that lasts." },
+        { title: "Standing seam roofs", text: "Clean, continuous seams with hidden fasteners, for a clean, modern look." },
         { title: "Metal panel roofs", text: "Exposed-fastener panels for homes, garages, barns and outbuildings." },
         { title: "Porches and accents", text: "Metal roofs over porches, bay windows and patio covers, paired with your shingle roof." },
         { title: "Metal roof repair", text: "Leaks, loose fasteners and flashing on existing metal roofs." },

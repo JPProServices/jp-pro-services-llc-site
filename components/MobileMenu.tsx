@@ -69,7 +69,7 @@ export default function MobileMenu({ phone, phoneHref }: Props) {
       document.body.style.right = previousRight;
       // "instant" so closing the menu doesn't visibly scroll the page from the top
       window.scrollTo({ top: scrollY, behavior: "instant" });
-      toggle?.focus();
+      toggle?.focus({ preventScroll: true });
     };
   }, [isOpen]);
 
@@ -179,7 +179,7 @@ export default function MobileMenu({ phone, phoneHref }: Props) {
                 </button>
                 {servicesOpen && (
                   <div className="ml-4 mt-2 space-y-1">
-                    <a href="/roofing-gutters" className="block py-3 px-3 font-semibold text-white hover:bg-zinc-700 rounded transition-colors text-sm" onClick={closeMenu}>All roofing &amp; gutters</a>
+                    <a href="/roofing-gutters" className="block py-3 px-3 font-semibold text-white hover:bg-zinc-700 rounded transition-colors text-sm" onClick={closeMenu}>All Roofing &amp; Gutters</a>
                     {roofingMenu.map((group) => (
                       <div key={group.title} className="pt-2">
                         <p className="px-3 pb-1 text-xs font-semibold uppercase tracking-[0.16em] text-slate-500">{group.title}</p>

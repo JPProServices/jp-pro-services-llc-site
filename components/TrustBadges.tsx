@@ -11,7 +11,7 @@ type Props = {
 const LOGO_SHADOW = "drop-shadow-[0_1px_2px_rgba(0,0,0,0.45)]";
 
 function Dot() {
-  return <span aria-hidden="true" className="h-1.5 w-1.5 flex-shrink-0 rounded-full bg-slate-500" />;
+  return <span aria-hidden="true" className="hidden h-1.5 w-1.5 flex-shrink-0 rounded-full bg-slate-500 sm:inline-block" />;
 }
 
 export default function TrustBadges({ size = "sm", showLicensedBadge = true, dots = false }: Props) {

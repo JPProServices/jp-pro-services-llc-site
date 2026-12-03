@@ -1,5 +1,6 @@
 "use client";
-import { useId, useState, type FormEvent } from "react";
+import { useId, useRef, useState, type FormEvent } from "react";
+import { usePathname } from "next/navigation";
 
 type Props = {
   variant?: "card" | "inline";
@@ -10,7 +11,7 @@ type Status = { type: "idle" } | { type: "sending" } | { type: "sent" } | { type
 
 const PHONE = "(615) 956-4920";
 const inputClass =
-  "mt-1 w-full rounded-xl border border-slate-600 bg-black px-3 py-2 text-white placeholder-slate-400 transition-colors duration-200";
+  "mt-1 min-h-11 w-full rounded-xl border border-slate-600 bg-black px-3 py-2 text-white placeholder-slate-400 transition-colors duration-200";
 
 export default function LeadCTA({ variant = "card", kind = "estimate" }: Props) {
   const action = process.env.NEXT_PUBLIC_FORMSPREE_ENDPOINT || "";
@@ -18,11 +19,15 @@ export default function LeadCTA({ variant = "card", kind = "estimate" }: Props) 
   const uid = useId();
   const id = (name: string) => `${uid}-${name}`;
   const [status, setStatus] = useState<Status>({ type: "idle" });
+  // Blocks a second submit before React re-renders the disabled button.
+  const sending = useRef(false);
+  // Sent with the request so the email shows which page the lead came from (/welcome = QR code).
+  const pathname = usePathname();
 
   const wrap =
     variant === "inline"
       ? "rounded-2xl border border-zinc-700 bg-zinc-800/90 p-4"
-      : "rounded-2xl border border-white/15 bg-white/10 p-5 backdrop-blur";
+      : "rounded-2xl border border-white/15 bg-zinc-950/80 p-5";
   const containerClasses = variant === "inline" && kind === "contact" ? `${wrap} w-full` : `${wrap} max-w-md ml-auto`;
 
   async function handleSubmit(e: FormEvent<HTMLFormElement>) {
@@ -33,6 +38,8 @@ export default function LeadCTA({ variant = "card", kind = "estimate" }: Props) 
       setStatus({ type: "error", message: "Our form isn't available right now. Please call us instead." });
       return;
     }
+    if (sending.current) return;
+    sending.current = true;
     setStatus({ type: "sending" });
     try {
       const response = await fetch(action, {
@@ -45,6 +52,8 @@ export default function LeadCTA({ variant = "card", kind = "estimate" }: Props) 
       setStatus({ type: "sent" });
     } catch {
       setStatus({ type: "error", message: "Something went wrong sending your request. Please call us instead." });
+    } finally {
+      sending.current = false;
     }
   }
 
@@ -52,7 +61,9 @@ export default function LeadCTA({ variant = "card", kind = "estimate" }: Props) 
     return (
       <aside id={kind === "estimate" ? "estimate" : undefined} className={`${containerClasses} scroll-mt-28`}>
         <div role="status" className="py-6 text-center">
-          <h2 className="text-xl font-semibold text-white">Thanks, we got your request.</h2>
+          <h2 ref={(heading) => heading?.focus()} tabIndex={-1} className="text-xl font-semibold text-white outline-none">
+            Thanks, we got your request.
+          </h2>
           <p className="mt-2 text-slate-300">
             We&apos;ll get back to you during office hours, Monday–Saturday, 8:00 AM–4:00 PM. Need us sooner? Call{" "}
             <a href="tel:+16159564920" className="font-semibold text-yellow-400 underline underline-offset-4">{PHONE}</a>.
@@ -75,6 +86,7 @@ export default function LeadCTA({ variant = "card", kind = "estimate" }: Props) 
       <form action={action} method="POST" className="grid gap-3" onSubmit={handleSubmit}>
         {/* Honeypot */}
         <input type="text" name="_gotcha" className="hidden" tabIndex={-1} autoComplete="off" aria-hidden="true" />
+        <input type="hidden" name="page" value={pathname} />
 
         <div className="grid gap-3 md:grid-cols-2">
           <div>

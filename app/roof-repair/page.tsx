@@ -8,7 +8,7 @@ import { roofingPages, secondaryRoofingPages } from "@/components/services";
 export const metadata: Metadata = pageMetadata(
   "/roof-repair",
   "Roof Repair in Nashville | JP Pro Services",
-  "Roof leak, shingle and flashing repair for homeowners near Nashville, with GAF materials.",
+  "Roof leak, shingle and flashing repair within 50 miles of Nashville, with GAF materials from a GAF certified contractor. Free estimates, Mon–Sat.",
 );
 
 const drone = (name: string, alt: string) => ({ src: `/images/roofing/roof-2026-11-${name}.jpg`, alt });

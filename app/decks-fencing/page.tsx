@@ -2,9 +2,10 @@ import type { Metadata } from "next";
 import { pageMetadata } from "@/components/seo";
 
 import ServicePage from "@/components/ServicePage";
+import { services } from "@/components/services";
 import { reviews } from "@/components/reviews";
 
-export const metadata: Metadata = pageMetadata("/decks-fencing", "Decks, Fencing & Outdoor Living in Nashville | JP Pro Services", "Wood and composite decks, fences and screened porches near Nashville, with a 2-year labor warranty.");
+export const metadata: Metadata = pageMetadata("/decks-fencing", "Decks, Fencing & Outdoor Living in Nashville | JP Pro Services", "Wood and composite decks (Trex, TimberTech), fences and screened porches within 50 miles of Nashville. Licensed, insured and bonded, with a 2-year labor warranty.");
 
 export default function Page() {
   return (
@@ -38,6 +39,12 @@ export default function Page() {
         { src: "/images/decks/deck-stairs-front.jpg", alt: "New deck with stairs on a yellow-sided home" },
         { src: "/images/decks/screened-porch-aerial.jpg", alt: "Aerial view of a screened porch with a shingle roof" },
         { src: "/images/decks/deck-stairs-porch.jpg", alt: "Deck stairs leading up to a screened porch" },
+      ]}
+      related={[
+        {
+          title: "Other services",
+          links: services.filter((s) => s.slug !== "decks-fencing").map((s) => ({ href: `/${s.slug}`, label: s.name })),
+        },
       ]}
     />
   );

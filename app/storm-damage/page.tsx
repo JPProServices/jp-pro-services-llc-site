@@ -8,7 +8,7 @@ import { roofingPages } from "@/components/services";
 export const metadata: Metadata = pageMetadata(
   "/storm-damage",
   "Storm Damage & Insurance Claims in Nashville | JP Pro Services",
-  "Storm damage roof repair near Nashville. We document the damage and work with your insurance adjuster.",
+  "Storm damage roof repair within 50 miles of Nashville. We document the damage, work with your insurance adjuster and use GAF materials.",
 );
 
 const drone = (name: string, alt: string) => ({ src: `/images/roofing/roof-2026-11-${name}.jpg`, alt });

@@ -54,7 +54,7 @@ function LicenseLink() {
       href="https://verify.tn.gov/"
       target="_blank"
       rel="noopener noreferrer"
-      className="text-xs text-slate-400 underline-offset-2 hover:text-yellow-400 hover:underline"
+      className="inline-block py-2 text-xs text-slate-400 underline-offset-2 hover:text-yellow-400 hover:underline"
     >
       TN Home Improvement License #13503 · Verify
     </a>
@@ -63,7 +63,7 @@ function LicenseLink() {
 
 function PrivacyLink() {
   return (
-    <a href="/privacy" className="text-xs text-slate-400 underline-offset-2 hover:text-yellow-400 hover:underline">
+    <a href="/privacy" className="inline-block py-2 text-xs text-slate-400 underline-offset-2 hover:text-yellow-400 hover:underline">
       Privacy Policy
     </a>
   );
@@ -99,7 +99,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
                     alt=""
                     width={600}
                     height={96}
-                    className="h-12 w-auto xl:h-10"
+                    className="h-9 w-auto min-[360px]:h-10 sm:h-12 xl:h-10"
                   />
                 </a>
 

@@ -189,15 +189,14 @@ export default function GalleryClient() {
         </div>
       </section>
 
-      <section className="py-16 bg-black">
-        <div className="mx-auto w-[min(1400px,94%)]">
-          <ul className="columns-1 md:columns-2 lg:columns-3 xl:columns-4 gap-6 space-y-6">
+      <section className="pb-16 bg-black">
+        <div className="mx-auto w-[min(1200px,94%)]">
+          <ul className="columns-1 md:columns-2 lg:columns-3 gap-6 space-y-6">
             {projects.map((project, position) => (
               <li key={project.id} className="break-inside-avoid">
                 <button
                   type="button"
                   onClick={(e) => open(project, e.currentTarget)}
-                  aria-label={`View ${project.images.length} photos: ${project.name}`}
                   className="group block w-full overflow-hidden rounded-xl border border-zinc-700 bg-zinc-800 text-left transition-shadow duration-300 hover:shadow-2xl"
                 >
                   <span className="relative block">
@@ -212,7 +211,10 @@ export default function GalleryClient() {
                     />
                   </span>
                   <span className="flex items-center justify-between gap-3 px-4 py-3">
-                    <span className="font-semibold text-white">{project.name}</span>
+                    <span className="font-semibold text-white">
+                      <span className="sr-only">View {project.images.length} photos: </span>
+                      {project.name}
+                    </span>
                     <span className="text-sm text-slate-400">{project.service}</span>
                   </span>
                 </button>

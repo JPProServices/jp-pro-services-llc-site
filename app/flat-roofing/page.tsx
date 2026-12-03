@@ -7,7 +7,7 @@ import { roofingPages, secondaryRoofingPages } from "@/components/services";
 export const metadata: Metadata = pageMetadata(
   "/flat-roofing",
   "Flat Roofing in Nashville | JP Pro Services",
-  "TPO, EPDM rubber and PVC flat roofs installed and repaired near Nashville, with a 5-year labor warranty.",
+  "TPO, EPDM rubber and PVC flat roofs installed and repaired for homes and businesses within 50 miles of Nashville, with a 5-year labor warranty.",
 );
 
 export default function Page() {

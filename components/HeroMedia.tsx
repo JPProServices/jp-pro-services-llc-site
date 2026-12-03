@@ -40,16 +40,28 @@ export default function HeroMedia({ poster, posterAlt = "", videoSrc, mobileVide
     }
   };
 
-  // Load the video only after the page has finished loading, so the poster stays the LCP image.
+  // Desktop: load the video a moment after the page has loaded, so the poster stays the LCP image.
+  // Phones: wait for the first touch or scroll, so the page itself gets the phone's attention first.
   useEffect(() => {
     if (!videoSrc || shouldSkipVideo()) return;
+    const isMobile = window.matchMedia("(max-width: 767px)").matches;
+    const interactions = ["pointerdown", "touchstart", "scroll", "keydown"] as const;
+    let timer: number | undefined;
     const pick = () => {
-      const isMobile = window.matchMedia("(max-width: 767px)").matches;
+      interactions.forEach((type) => window.removeEventListener(type, pick));
       setSrc(isMobile && mobileVideoSrc ? mobileVideoSrc : videoSrc);
     };
-    if (document.readyState === "complete") pick();
-    else window.addEventListener("load", pick, { once: true });
-    return () => window.removeEventListener("load", pick);
+    const schedule = () => {
+      if (isMobile) interactions.forEach((type) => window.addEventListener(type, pick, { once: true, passive: true }));
+      else timer = window.setTimeout(pick, 1500);
+    };
+    if (document.readyState === "complete") schedule();
+    else window.addEventListener("load", schedule, { once: true });
+    return () => {
+      window.removeEventListener("load", schedule);
+      interactions.forEach((type) => window.removeEventListener(type, pick));
+      window.clearTimeout(timer);
+    };
   }, [videoSrc, mobileVideoSrc]);
 
   // Pause the clip while it is off screen to save battery.
@@ -67,7 +79,7 @@ export default function HeroMedia({ poster, posterAlt = "", videoSrc, mobileVide
   return (
     <>
       <div aria-hidden={!posterAlt} className="hero-fade absolute inset-0 -z-10">
-        <Image src={poster} alt={posterAlt} fill priority fetchPriority="high" sizes="100vw" quality={65} className="object-cover" />
+        <Image src={poster} alt={posterAlt} fill priority fetchPriority="high" sizes="(max-width: 768px) 200vw, 100vw" quality={65} className="object-cover" />
         {src ? (
           <video
             ref={videoRef}
@@ -80,7 +92,7 @@ export default function HeroMedia({ poster, posterAlt = "", videoSrc, mobileVide
             preload="auto"
           />
         ) : null}
-        <div className="absolute inset-0 bg-gradient-to-b from-black/70 via-black/55 to-black/80" />
+        <div className="absolute inset-0 bg-gradient-to-b from-black/80 via-black/70 to-black/85" />
       </div>
       {src ? (
         <button

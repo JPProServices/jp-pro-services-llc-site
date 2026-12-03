@@ -2,9 +2,10 @@ import type { Metadata } from "next";
 import { pageMetadata } from "@/components/seo";
 
 import ServicePage from "@/components/ServicePage";
+import { services } from "@/components/services";
 import { reviews } from "@/components/reviews";
 
-export const metadata: Metadata = pageMetadata("/siding-exteriors", "Siding & Exterior Finishes in Nashville | JP Pro Services", "Siding and exterior finishes for homes near Nashville, with a 2-year labor warranty.");
+export const metadata: Metadata = pageMetadata("/siding-exteriors", "Siding & Exterior Finishes in Nashville | JP Pro Services", "Vinyl, fiber cement and board-and-batten siding, soffit, fascia and trim for homes within 50 miles of Nashville, with a 2-year labor warranty.");
 
 export default function Page() {
   return (
@@ -30,6 +31,12 @@ export default function Page() {
         { src: "/images/siding/board-batten-rear.jpg", alt: "Board-and-batten gable siding above brick" },
         { src: "/images/siding/board-batten-dormer.jpg", alt: "Board-and-batten siding on a dormer" },
         { src: "/images/siding/siding-install.jpg", alt: "Crew member installing gable siding from a ladder" },
+      ]}
+      related={[
+        {
+          title: "Other services",
+          links: services.filter((s) => s.slug !== "siding-exteriors").map((s) => ({ href: `/${s.slug}`, label: s.name })),
+        },
       ]}
     />
   );

@@ -13,7 +13,7 @@ const links = [
 
 export default function SocialLinks() {
   return (
-    <div className="flex items-center gap-3">
+    <div className="flex items-center gap-1">
       {links.map((l) => (
         <a
           key={l.name}
@@ -21,7 +21,7 @@ export default function SocialLinks() {
           target="_blank"
           rel="noopener noreferrer"
           aria-label={`JP Pro Services on ${l.name}`}
-          className="text-slate-400 hover:text-yellow-400 transition-colors duration-200"
+          className="inline-flex h-11 w-11 items-center justify-center text-slate-400 hover:text-yellow-400 transition-colors duration-200"
         >
           <svg className="w-5 h-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
             <path d={l.path} />

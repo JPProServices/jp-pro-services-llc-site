@@ -75,7 +75,7 @@ function RoofingMenu({
             className="flex items-center justify-between rounded-md px-3 py-2.5 font-semibold text-white transition-colors duration-200 hover:bg-zinc-700/60 hover:text-yellow-400"
             onClick={onClose}
           >
-            All roofing &amp; gutters
+            All Roofing &amp; Gutters
             <span aria-hidden>→</span>
           </a>
           <div className={`mt-2 grid gap-2 border-t border-zinc-700 pt-3 ${roofingMenu.length > 1 ? "grid-cols-2" : "grid-cols-1"}`}>
@@ -125,10 +125,11 @@ export default function DesktopNav() {
 
     const handleEscape = (event: KeyboardEvent) => {
       if (event.key === "Escape") {
-        setOpenMenu((current) => {
-          if (current) document.querySelector<HTMLElement>('[aria-controls="roofing-menu"]')?.focus();
-          return null;
-        });
+        // Move focus off the menu links before they're hidden
+        if (navRef.current?.contains(document.activeElement)) {
+          document.querySelector<HTMLElement>('[aria-controls="roofing-menu"]')?.focus();
+        }
+        setOpenMenu(null);
       }
     };
 

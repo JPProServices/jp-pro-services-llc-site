@@ -33,7 +33,7 @@ export const businessJsonLd = {
   areaServed: {
     "@type": "GeoCircle",
     geoMidpoint: { "@type": "GeoCoordinates", latitude: 36.1627, longitude: -86.7816 },
-    geoRadius: "80467",
+    geoRadius: 80467,
   },
   hasCredential: {
     "@type": "EducationalOccupationalCredential",
