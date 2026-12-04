@@ -48,7 +48,7 @@ export default function PrivacyPage() {
     <main className="bg-black pb-16 md:pb-24">
       <section className="mx-auto w-[min(760px,94%)] pt-16 md:pt-24">
         <h1 className="text-[clamp(2.25rem,3vw+1rem,3.5rem)] font-extrabold leading-none text-white">Privacy Policy</h1>
-        <p className="mt-4 text-sm text-slate-400">Last updated: [date approved]</p>
+        <p className="mt-4 text-sm text-slate-400">Last updated: December 4, 2026</p>
         <p className="mt-6 text-lg leading-relaxed text-slate-300">
           This page explains what information JP Pro Services receives through this website and how we use it.
         </p>
