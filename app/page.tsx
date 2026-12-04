@@ -18,23 +18,30 @@ export const metadata: Metadata = pageMetadata(
   "Roofing and gutters, decks and fencing, siding and remodeling within 50 miles of Nashville. GAF certified, BBB accredited, licensed, insured and bonded.",
 );
 
+// Phones show these four as a 2x2 grid, so each card has a shorter phone version
+// of its text to keep the squares even.
 function TrustMetricCard({
   badge,
   eyebrow,
   title,
   description,
+  phoneDescription,
 }: {
   badge: ReactNode;
   eyebrow: string;
   title: string;
   description: string;
+  phoneDescription: string;
 }) {
   return (
-    <div className="group rounded-2xl border border-zinc-800 bg-zinc-950/80 p-6 text-left shadow-[0_20px_60px_rgba(0,0,0,0.28)] transition-all duration-300 hover:-translate-y-1 hover:border-zinc-700">
-      <div className="mb-5 flex h-16 items-center">{badge}</div>
-      <p className="text-xs font-semibold uppercase tracking-[0.22em] text-slate-500">{eyebrow}</p>
-      <div className="mt-3 text-3xl font-extrabold tracking-tight text-white">{title}</div>
-      <p className="mt-2 max-w-[18rem] text-base leading-relaxed text-slate-300">{description}</p>
+    <div className="group rounded-2xl border border-zinc-800 bg-zinc-950/80 p-4 text-left shadow-[0_20px_60px_rgba(0,0,0,0.28)] transition-all duration-300 hover:-translate-y-1 hover:border-zinc-700 sm:p-6">
+      <div className="mb-3 flex h-11 items-center sm:mb-5 sm:h-16">{badge}</div>
+      <p className="text-[10px] font-semibold uppercase tracking-[0.16em] text-slate-500 sm:text-xs sm:tracking-[0.22em]">{eyebrow}</p>
+      <div className="mt-2 text-[22px] font-extrabold leading-tight tracking-tight text-white sm:mt-3 sm:text-3xl">{title}</div>
+      <p className="mt-1.5 text-sm leading-snug text-slate-300 sm:mt-2 sm:max-w-[18rem] sm:text-base sm:leading-relaxed">
+        <span className="sm:hidden">{phoneDescription}</span>
+        <span className="hidden sm:inline">{description}</span>
+      </p>
     </div>
   );
 }
@@ -47,7 +54,7 @@ function MetricIcon({
   children: ReactNode;
 }) {
   return (
-    <div className={`inline-flex h-14 w-14 items-center justify-center rounded-2xl text-white shadow-lg shadow-black/20 ${accentClassName}`}>
+    <div className={`inline-flex h-11 w-11 items-center justify-center rounded-xl text-white shadow-lg shadow-black/20 sm:h-14 sm:w-14 sm:rounded-2xl ${accentClassName}`}>
       {children}
     </div>
   );
@@ -164,7 +171,7 @@ export default function HomePage() {
       {/* Trust & Stats Bar */}
       <section className="bg-black md:bg-gradient-to-r md:from-zinc-900 md:to-black py-12 border-y border-zinc-700">
         <div className="mx-auto w-[min(1200px,94%)]">
-          <div className="grid grid-cols-1 gap-5 md:grid-cols-2 xl:grid-cols-4">
+          <div className="grid grid-cols-2 gap-3 sm:gap-5 xl:grid-cols-4">
             <TrustMetricCard
               badge={
                 <MetricIcon accentClassName="bg-yellow-500 text-black">
@@ -176,12 +183,14 @@ export default function HomePage() {
               eyebrow="Owner Experience"
               title="19 Years"
               description="Hands-on construction experience behind every project we take on."
+              phoneDescription="Hands-on construction experience."
             />
             <TrustMetricCard
               badge={<MetricIcon accentClassName="bg-blue-700"><ShieldIcon /></MetricIcon>}
               eyebrow="Roofing Warranty"
               title="5 + 50 Years"
               description="5 years on labor and 50 years on materials on roofing."
+              phoneDescription="5 years on labor and 50 years on materials."
             />
             <TrustMetricCard
               badge={
@@ -199,14 +208,16 @@ export default function HomePage() {
               eyebrow="All Other Work"
               title="2 Years"
               description="Labor warranty on decks, fencing, siding and remodeling."
+              phoneDescription="Labor warranty on decks, siding and more."
             />
             <TrustMetricCard
               badge={
-                <BBBSeal className="inline-flex" imageClassName="h-[46px] w-auto" />
+                <BBBSeal className="inline-flex" imageClassName="h-auto w-full max-w-[150px] sm:h-[46px] sm:w-auto sm:max-w-none" />
               }
               eyebrow="Better Business Bureau"
               title="A+ Rated"
               description="BBB accredited business. The rating on the seal updates live from our BBB profile."
+              phoneDescription="BBB accredited business."
             />
           </div>
 

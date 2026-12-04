@@ -20,7 +20,7 @@ export default function TrustBadges({ size = "sm", showLicensedBadge = true, dot
   const textSize = size === "lg" ? "text-base" : "text-sm";
 
   return (
-    <div className="flex flex-wrap items-center gap-x-5 gap-y-3">
+    <div className={`flex flex-wrap items-center gap-x-5 gap-y-3 ${dots ? "justify-center" : ""}`}>
       <BBBSeal className="inline-flex" imageClassName={`${sealHeight} w-auto ${LOGO_SHADOW}`} />
       {dots ? <Dot /> : null}
       <img

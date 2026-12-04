@@ -6,17 +6,29 @@ function HeroBadge({
   accentClassName,
   icon,
   text,
+  phoneText,
 }: {
   accentClassName: string;
   icon: ReactNode;
   text: string;
+  phoneText?: string;
 }) {
+  // Smaller on phones so both badges fit on one line; each badge hugs its own text.
   return (
-    <span className="inline-flex items-center gap-3 rounded-xl border border-white/15 bg-black/45 px-3 py-2.5 text-white shadow-lg shadow-black/20 backdrop-blur-md">
-      <span className={`inline-flex h-9 w-9 items-center justify-center rounded-lg text-white ${accentClassName}`}>
+    <span className="inline-flex items-center gap-2 whitespace-nowrap rounded-xl border border-white/15 bg-black/45 py-1.5 pl-1.5 pr-2.5 text-white shadow-lg shadow-black/20 backdrop-blur-md sm:gap-3 sm:px-3 sm:py-2.5">
+      <span className={`inline-flex h-7 w-7 items-center justify-center rounded-lg text-white sm:h-9 sm:w-9 ${accentClassName}`}>
         {icon}
       </span>
-      <span className="font-semibold tracking-tight">{text}</span>
+      <span className="text-[13px] font-semibold tracking-tight sm:text-base">
+        {phoneText ? (
+          <>
+            <span className="sm:hidden">{phoneText}</span>
+            <span className="hidden sm:inline">{text}</span>
+          </>
+        ) : (
+          text
+        )}
+      </span>
     </span>
   );
 }
@@ -25,7 +37,7 @@ export default function Hero() {
   return (
     <div>
       {/* Top badges */}
-      <div className="mb-6 flex flex-wrap gap-3">
+      <div className="mb-5 flex flex-wrap gap-2 sm:mb-6 sm:gap-3">
         <HeroBadge
           accentClassName="bg-yellow-500 text-black"
           icon={
@@ -34,6 +46,7 @@ export default function Hero() {
             </svg>
           }
           text="19 Years of Construction Experience"
+          phoneText="19 Years' Experience"
         />
         <HeroBadge
           accentClassName="bg-blue-700"
