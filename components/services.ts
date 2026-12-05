@@ -46,7 +46,7 @@ export const services: Service[] = [
     shortName: "Remodeling",
     summary: "Interior remodeling and home improvement projects, planned around how you use your home.",
     bullets: ["Kitchens and bathrooms", "Flooring", "Home improvement projects"],
-    image: { src: "/images/remodel/sunroom-side.jpg", alt: "Sunroom with tall windows being finished on a yellow home" },
+    image: { src: "/images/remodel/interiors/black-gold-kitchen.jpg", alt: "Kitchen with black shaker cabinets, gold pulls and a white waterfall island" },
     warranty: "2-year labor warranty",
   },
 ];

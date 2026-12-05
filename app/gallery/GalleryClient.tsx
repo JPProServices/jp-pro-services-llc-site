@@ -63,6 +63,38 @@ const projects: Project[] = [
     ],
   },
   {
+    id: 13,
+    name: "Kitchen and dining room",
+    service: "Remodeling",
+    images: [
+      { src: "/images/remodel/interiors/black-gold-kitchen.jpg", alt: "Kitchen with black shaker cabinets, gold pulls and a white waterfall island" },
+      { src: "/images/remodel/interiors/black-gold-kitchen-alt.jpg", alt: "Another view of the black and gold kitchen with crystal pendants" },
+      { src: "/images/remodel/interiors/dining-room.jpg", alt: "Dining room with a black and wood diagonal accent wall and a crystal chandelier" },
+    ],
+  },
+  {
+    id: 14,
+    name: "Custom built-in and arched hallway",
+    service: "Remodeling",
+    images: [
+      { src: "/images/remodel/interiors/arched-built-in.jpg", alt: "Wall-to-wall wood built-in with a lit arched niche and floating shelves" },
+      { src: "/images/remodel/interiors/built-in-detail-right.jpg", alt: "Close-up of the built-in's arch trim, shelves and shaker doors" },
+      { src: "/images/remodel/interiors/built-in-detail-closeup.jpg", alt: "Oak shaker cabinet doors with brass knobs beside the lit niche" },
+      { src: "/images/remodel/interiors/arched-hallway.jpg", alt: "Arched barrel-ceiling hallway lined with gold wall sconces" },
+      { src: "/images/remodel/interiors/staircase-wainscoting.jpg", alt: "Staircase with oak treads, black balusters and picture-frame paneling" },
+    ],
+  },
+  {
+    id: 15,
+    name: "Bathrooms",
+    service: "Remodeling",
+    images: [
+      { src: "/images/remodel/interiors/marble-shower-bathroom.jpg", alt: "Bathroom with marble-look tile and a frameless glass shower" },
+      { src: "/images/remodel/interiors/double-vanity-bathroom.jpg", alt: "Bathroom with a pine plank wall and two wood vessel sinks" },
+      { src: "/images/remodel/interiors/tub-shower-tile.jpg", alt: "Tub and shower surround in vertical cream tile with gold fixtures" },
+    ],
+  },
+  {
     id: 7,
     name: "Sunroom",
     service: "Remodeling",
