@@ -10,11 +10,13 @@ type Props = {
 type Status = { type: "idle" } | { type: "sending" } | { type: "sent" } | { type: "error"; message: string };
 
 const PHONE = "(615) 956-4920";
+// Formspree form owned by jpproservicesllc2024@gmail.com. Not a secret: it ends up in the page HTML anyway.
+const FORM_ENDPOINT = "https://formspree.io/f/xeakjbra";
 const inputClass =
   "mt-1 min-h-11 w-full rounded-xl border border-slate-600 bg-black px-3 py-2 text-white placeholder-slate-400 transition-colors duration-200";
 
 export default function LeadCTA({ variant = "card", kind = "estimate" }: Props) {
-  const action = process.env.NEXT_PUBLIC_FORMSPREE_ENDPOINT || "";
+  const action = FORM_ENDPOINT;
   // Unique ids so two forms on one page don't share labels.
   const uid = useId();
   const id = (name: string) => `${uid}-${name}`;
