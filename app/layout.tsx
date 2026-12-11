@@ -32,7 +32,7 @@ const ampersand = localFont({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://jpproservicesllc.com"),
+  metadataBase: new URL("https://jpproservicestn.com"),
   title: "JP Pro Services | Roofing, Decks, Siding & Remodeling in Nashville",
   description: "Roofing and gutters, decks and fencing, siding and remodeling for homeowners within 50 miles of Nashville.",
   openGraph: {

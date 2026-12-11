@@ -1,4 +1,4 @@
-export const SITE_URL = "https://jpproservicesllc.com";
+export const SITE_URL = "https://jpproservicestn.com";
 export const BUSINESS_ID = `${SITE_URL}/#business`;
 
 // Structured data for search engines. Only facts the client has confirmed; no ratings or
